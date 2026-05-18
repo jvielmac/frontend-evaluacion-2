@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 1</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script1.js"></script>
+</head>
+<body>
+    <div class="contenedor">
+        <h2>Ordenar helado</h2>
+        <form>
+            <div>
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" name="nombre" id="nombre">
+            </div>
+            <div>
+                <label for="direccion">Dirección:</label>
+                <input type="text" name="direccion" id="direccion">
+            </div>
+            <div>
+                <label for="sabor">Sabor del helado:</label>
+                <select name="sabor" id="sabor">
+                    <option value="">Elige un sabor...</option>
+                    <option>Vainilla</option>
+                    <option>Frutilla</option>
+                    <option>Chocolate</option>
+                    <option>Piña</option>
+                    <option>Mango</option>
+                </select>
+            </div>
+            <div>
+                <input type="checkbox" name="caramelo" id="caramelo">
+                <label for="caramelo">Deseo agregar salsa de caramelo al pedido</label>
+            </div>
+            <div>
+                <input type="checkbox" name="chispas" id="chispas">
+                <label for="chispas">Deseo agregar chispas de chocolate al pedido</label>
+            </div>
+        </form>
+        <button onclick="validar()">Validar</button>
+    </div>
+</body>
+</html>

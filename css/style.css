@@ -1,0 +1,40 @@
+body {
+    color: whitesmoke;
+    background-color: #8686ac;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contenedor {
+    width: 75%;
+    max-width: 700px;
+    background-color: #505081;
+    margin: 30px 0px;
+    padding: 10px;
+}
+
+body, .contenedor {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor form div {
+    margin-bottom: 10px;
+}
+
+.contenedor button {
+    width: 25%;
+}
+
+.cuadrado {
+    width: 60px;
+    height: 60px;
+    background-color: red;
+}
+
+.contenedor-cuadrados {
+    display: flex;
+    justify-content: space-around;
+    width: 75%;
+}
